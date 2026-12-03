@@ -606,3 +606,31 @@
     description: "Three levels built on English YouTube videos: one-concept lessons, intermediate key points, and advanced term explanations. A separate AI tool setup section follows official videos for Claude, Claude Code, ChatGPT, Gemini and Grok (connectors, memory, skills). Lesson text is in Traditional Chinese. Key points and quizzes only, no transcripts. AI-drafted, so check the original video."
     tomorrow: "Take one beginner lesson, then explain the idea to someone using your own analogy"
     labels: ["Start learning", "Source"]
+
+- id: robot-vacuum
+  title: '掃地機器人怎麼看房間'
+  type: website
+  category: 教學
+  level: 1
+  modules: [M01, M02]
+  platforms: ['Claude', 'Claude Code', 'ChatGPT']
+  summary: '邊玩邊學掃地機器人怎麼用光達看房間、畫地圖；一段提示詞就能做出迷你教學頁。'
+  description: '六章互動教材：感測器、建圖、定位、規劃、覆蓋、SLAM，含動畫與翻車案例。可複製提示詞做成單檔 HTML，對比離群值把沙發從地圖抹掉的前後。'
+  tomorrow: '打開 Claude，貼上提示詞，做一個光達建圖小實驗'
+  cover: robot-vacuum.webp
+  links:
+    - label: '看成品與提示詞'
+      url: 'https://robot-vacuum.launchdock.app'
+      kind: open
+    - label: '原始碼'
+      url: 'https://github.com/589411/lab-robot-vacuum'
+      kind: repo
+  status: active
+  check: head
+  added: 2026-12-03
+  en:
+    title: "How a robot vacuum sees a room"
+    summary: "Learn how a robot vacuum uses LiDAR and builds a map by playing. One prompt makes a mini teaching page; the full version has six chapters and a sandbox game."
+    description: "Open the six-chapter interactive guide: sensors, mapping, localization, path planning, coverage, and a full SLAM loop. Each chapter has a plain-language explanation, a step-by-step animation, a parameter sandbox, and a real failure case. Paste the prompt into Claude or Claude Code to get a single HTML file that shows LiDAR rays, an occupancy grid, and a before-and-after of outlier beams erasing a sofa from the map."
+    tomorrow: "Open Claude or Claude Code, paste the prompt, and try Replay the problem vs Apply the fix."
+    labels: ["Demo and prompt", "Source"]
