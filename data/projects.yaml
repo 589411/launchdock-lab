@@ -587,7 +587,7 @@
   modules: [M02, M09, M01]
   platforms: ['GitHub', 'Cloudflare', 'YouTube', 'Antigravity', 'Claude Code']
   summary: '沒有數學、資工背景也能學：簡單版一次學一個觀念配生活比喻，想深入再看中級與困難級。'
-  description: '用國外 YouTube 好影片學 AI，分三級：簡單版是一課一觀念的短課，中級整理重點，困難級另有名詞解釋。本站放中文重點與自我測驗，不轉載逐字稿，影片用官方播放器播放。內容由 agy 依字幕整理、程式檢查格式與涵蓋範圍，可能有錯，以原影片為準。'
+  description: '用國外 YouTube 好影片學 AI，分三級：簡單版是一課一觀念的短課，中級整理重點，困難級另有名詞解釋。本站放中文重點與自我測驗，不轉載逐字稿，影片用官方播放器播放。另有獨立的「AI 工具設定」區，跟著官方影片學 Claude、Claude Code、ChatGPT、Gemini、Grok 的連接器、記憶、技能等設定。內容由 agy 依字幕整理、程式檢查格式與涵蓋範圍，可能有錯，以原影片為準。'
   tomorrow: '看一堂簡單版，把學到的觀念用自己的比喻講給一個人聽'
   qr: true
   links:
@@ -603,6 +603,6 @@
   en:
     title: "🧠 Understand AI"
     summary: "Learn AI without a math or CS background: one idea per short lesson with an everyday analogy, then go deeper at two more levels."
-    description: "Three levels built on English YouTube videos: one-concept lessons, intermediate key points, and advanced term explanations. Lesson text is in Traditional Chinese. Key points and quizzes only, no transcripts. AI-drafted, so check the original video."
+    description: "Three levels built on English YouTube videos: one-concept lessons, intermediate key points, and advanced term explanations. A separate AI tool setup section follows official videos for Claude, Claude Code, ChatGPT, Gemini and Grok (connectors, memory, skills). Lesson text is in Traditional Chinese. Key points and quizzes only, no transcripts. AI-drafted, so check the original video."
     tomorrow: "Take one beginner lesson, then explain the idea to someone using your own analogy"
     labels: ["Start learning", "Source"]
