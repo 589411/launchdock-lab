@@ -606,3 +606,34 @@
     description: "Three levels built on English YouTube videos: one-concept lessons, intermediate key points, and advanced term explanations. A separate AI tool setup section follows official videos for Claude, Claude Code, ChatGPT, Gemini and Grok (connectors, memory, skills). Lesson text is in Traditional Chinese. Key points and quizzes only, no transcripts. AI-drafted, so check the original video."
     tomorrow: "Take one beginner lesson, then explain the idea to someone using your own analogy"
     labels: ["Start learning", "Source"]
+- id: lego-sim
+  title: '⚙️ 樂高 Technic 機構模擬器'
+  type: website
+  category: 教學
+  level: 2
+  modules: [M02, M09, M01]
+  platforms: ['Cloudflare', 'Claude Code', 'GitHub']
+  summary: '在瀏覽器組裝樂高齒輪、十字軸與擺臂，裝上去就真的轉動，支援 iPad 觸控、快速自動補支架與作品分享。'
+  description: '收錄 466 件樂高 Technic 零件縮圖與分類搜尋，預設無耗損 L0 探索模式讓大小朋友流暢組裝並即時看見齒輪比與連動，也可切到 L1 檢視馬達負載與估計值來源。支援快速自動補支架、爆炸圖、分享連結與 LDraw 匯入匯出。'
+  tomorrow: '打開範例切換快速組合，幫馬達多接一顆齒輪並分享作品連結給朋友'
+  cover: lego-sim.png
+  qr: true
+  links:
+    - label: '打開模擬器'
+      url: 'https://lego-sim.launchdock.app'
+      kind: open
+    - label: '備用網址'
+      url: 'https://lego-mech-sim.pages.dev'
+      kind: open
+    - label: '社群資料'
+      url: 'https://github.com/589411/lego-mech-sim-data'
+      kind: repo
+  status: active
+  check: head
+  added: 2027-01-01
+  en:
+    title: "⚙️ LEGO Technic Mechanism Simulator"
+    summary: "Snap LEGO gears, axles and arms in the browser and watch them really move—with iPad touch support, auto-support quick build, and share links."
+    description: "Includes a 466-part Technic thumbnail catalog with two-level categories, a smooth lossless L0 exploration mode for instant kinematic motion, plus an L1 realistic mode with labeled estimates. Supports auto-support gear meshing, exploded views, shareable links, and LDraw import/export."
+    tomorrow: "Switch to Quick Build, mesh one more gear onto the motor, and share your build link"
+    labels: ["Open simulator", "Backup URL", "Community data"]
